@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+
+ul li :hover{
+    color: #FF5538;
+}
